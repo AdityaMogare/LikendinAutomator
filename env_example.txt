@@ -1,0 +1,7 @@
+# LinkedIn Credentials
+# Copy this file to .env and fill in your actual credentials
+LI_EMAIL=your-email@example.com
+LI_PASSWORD=your-linkedin-password
+
+# Optional: Custom Chrome profile path
+# CHROME_USER_DATA_DIR=/Users/yourname/Library/Application Support/Google/Chrome/Default 
